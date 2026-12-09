@@ -23,7 +23,7 @@ export const ID_LOGIN_CHECK = `${ID_PREFIX}/do/off/ui/auth/login/check`;
 export const ID_LOGIN_CHECK_SINGLE = `${ID_PREFIX}/do/off/ui/auth/login/checkSingle`;
 
 export const LEARN_AUTH_ROAM = (ticket: string) =>
-  `${LEARN_PREFIX}/b/j_spring_security_thauth_roaming_entry?ticket=${ticket}`;
+  `${LEARN_PREFIX}/f/j_spring_security_thauth_roaming_entry?ticket=${ticket}`;
 
 export const LEARN_LOGOUT = `${LEARN_PREFIX}/f/j_spring_security_logout`;
 
